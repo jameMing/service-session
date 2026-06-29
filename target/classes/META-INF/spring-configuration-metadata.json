@@ -1,0 +1,67 @@
+{
+  "groups": [
+    {
+      "name": "spring.application.jwt",
+      "type": "com.service.session.props.SessionJwtProperties",
+      "sourceType": "com.service.session.props.SessionJwtProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "spring.application.jwt.access-expire-minutes",
+      "type": "java.lang.Integer",
+      "description": "Access JWT TTL (minutes).",
+      "sourceType": "com.service.session.props.SessionJwtProperties",
+      "defaultValue": 10
+    },
+    {
+      "name": "spring.application.jwt.access-expired-json-message",
+      "type": "java.lang.String",
+      "sourceType": "com.service.session.props.SessionJwtProperties",
+      "defaultValue": "访问令牌已过期"
+    },
+    {
+      "name": "spring.application.jwt.access-token-expired-http-status",
+      "type": "java.lang.Integer",
+      "description": "HTTP status for access JWT expired (default 419).",
+      "sourceType": "com.service.session.props.SessionJwtProperties",
+      "defaultValue": 419
+    },
+    {
+      "name": "spring.application.jwt.api-json-uri-prefix",
+      "type": "java.lang.String",
+      "description": "Only JSON error body is written when URI starts with this prefix (e.g. {@code \/api\/v1\/}).",
+      "sourceType": "com.service.session.props.SessionJwtProperties",
+      "defaultValue": "\/api\/v1\/"
+    },
+    {
+      "name": "spring.application.jwt.secret",
+      "type": "java.lang.String",
+      "sourceType": "com.service.session.props.SessionJwtProperties",
+      "defaultValue": "change-me"
+    },
+    {
+      "name": "spring.application.jwt.session-idle-minutes",
+      "type": "java.lang.Integer",
+      "description": "Sliding idle TTL for Redis session + refresh (minutes).",
+      "sourceType": "com.service.session.props.SessionJwtProperties",
+      "defaultValue": 30
+    },
+    {
+      "name": "spring.application.jwt.unauthorized-json-message",
+      "type": "java.lang.String",
+      "sourceType": "com.service.session.props.SessionJwtProperties",
+      "defaultValue": "认证失败，登录状态异常"
+    },
+    {
+      "name": "spring.application.jwt.expire-minutes",
+      "type": "java.lang.Integer",
+      "description": "Legacy: {@code spring.application.jwt.expire-minutes} maps to {@link #sessionIdleMinutes}.",
+      "sourceType": "com.service.session.props.SessionJwtProperties",
+      "defaultValue": 0,
+      "deprecated": true,
+      "deprecation": {}
+    }
+  ],
+  "hints": []
+}
